@@ -1,0 +1,10 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+
+.console-toolbar {
+	-fx-background-color: #F3F3F3;
+}
+
+.console {
+	-fx-font-family: 'Courier New', Courier, monospace;
+}
+

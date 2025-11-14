@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<BorderPane fx:id="parentContent" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" styleClass="project" stylesheets="@ProjectView.css" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1">
+	<top>
+      <VBox maxHeight="-Infinity" minHeight="-Infinity" minWidth="-Infinity" BorderPane.alignment="CENTER">
+         <children>
+      		<MenuBar>
+      			<menus>
+      				<Menu fx:id="projectMenuFile" mnemonicParsing="false" text="Archivo">
+      					<items>
+      						<MenuItem mnemonicParsing="false" text="Nuevo" />
+      						<SeparatorMenuItem mnemonicParsing="false" />
+      						<MenuItem mnemonicParsing="false" text="Abrir" />
+      						<SeparatorMenuItem mnemonicParsing="false" />
+      						<MenuItem mnemonicParsing="false" text="Guardar" />
+      						<MenuItem mnemonicParsing="false" text="Guardar como" />
+      						<SeparatorMenuItem mnemonicParsing="false" />
+      						<MenuItem mnemonicParsing="false" text="Salir" />
+      					</items>
+      				</Menu>
+      				<Menu fx:id="projectMenuVideo" mnemonicParsing="false" text="Pistas">
+      					<items>
+      						<MenuItem mnemonicParsing="false" text="Agregar Pista" />
+      						<MenuItem mnemonicParsing="false" text="Calibrar pista" />
+      						<MenuItem mnemonicParsing="false" text="Calibrar Stereo" />
+      						<MenuItem mnemonicParsing="false" text="Probar Calibracion Stereo" />
+      						<MenuItem mnemonicParsing="false" text="Renderizar 3D" />
+      					</items>
+      				</Menu>
+					<Menu fx:id="projectSettings" mnemonicParsing="false" text="Configuracion">
+						<items>
+							<MenuItem mnemonicParsing="false" text="Modo debug" />
+							<MenuItem mnemonicParsing="false" text="Modo por cuadro" />
+							<MenuItem mnemonicParsing="false" text="Correción Manual" />
+							<MenuItem mnemonicParsing="false" text="Resultados" />
+						</items>
+					</Menu>
+      			</menus>
+      		</MenuBar>
+         </children>
+      </VBox>
+   </top>
+   <center>
+      <GridPane fx:id="content" styleClass="content" BorderPane.alignment="CENTER">
+      </GridPane>
+   </center>
+
+</BorderPane>

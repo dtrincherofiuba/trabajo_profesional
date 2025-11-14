@@ -1,0 +1,59 @@
+# Directories #
+/build/
+/bin/
+target/
+
+*.class
+ 
+# Package Files #
+#*.jar
+*.war
+*.ear
+*.db
+*.log
+
+######################
+# Windows
+######################
+ 
+# Windows image file caches
+Thumbs.db 
+ 
+# Folder config file
+Desktop.ini
+
+######################
+# Eclipse
+######################
+ 
+*.pydevproject
+.project
+.metadata
+bin/**
+lib/bin/**
+app/bin/**
+tmp/**
+tmp/**/*
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.classpath
+.settings/
+.loadpath
+
+# CDT-specific
+.cproject
+.DS_Store
+*.log
+.vscode/launch.json
+settings.conf
+cal/
+cal_stereo/
+null/
+final4cam.mp4
+*.log
+settings_conf
+settings.con
+

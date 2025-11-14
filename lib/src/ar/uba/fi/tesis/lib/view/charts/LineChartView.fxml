@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.layout.AnchorPane ?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.chart.*?>
+<?import ar.uba.fi.tesis.lib.view.charts.LineChartWithMarkers ?>
+
+
+<AnchorPane fx:id="content" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="200.0" prefWidth="200.0" stylesheets="@LineChartView.css" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1">
+        <children>
+            <LineChartWithMarkers fx:id="lineChart">
+
+            </LineChartWithMarkers>
+            <Label fx:id="chartTitle" alignment="BOTTOM_RIGHT" text="Título" AnchorPane.leftAnchor="50.0" AnchorPane.topAnchor="5.0" styleClass="chart-view-title"  stylesheets="@LineChartView.css"/>
+            <Label fx:id="chartValue" alignment="BOTTOM_RIGHT" text="Valor seleccionado" AnchorPane.rightAnchor="5.0" AnchorPane.topAnchor="5.0" styleClass="chart-view-value"/>
+        </children>
+</AnchorPane>

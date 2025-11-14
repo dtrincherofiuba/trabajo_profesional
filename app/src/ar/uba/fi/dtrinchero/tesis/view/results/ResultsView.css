@@ -1,0 +1,18 @@
+.view-3d-pane {
+    -fx-background-color: #3C3D3D;
+}
+
+.view-button {
+    -fx-background-color: #353535c5;
+    -fx-background-radius: 15px;
+    -fx-text-fill: #FFFFFF;
+    
+}
+
+.view-button:hover{
+    -fx-background-color: #78767666;
+}
+
+.view-button:pressed{
+    -fx-background-color: #78767666;
+}

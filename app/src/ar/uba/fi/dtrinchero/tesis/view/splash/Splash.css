@@ -1,0 +1,20 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+
+.content-layout {
+	-fx-border-width: 1px;
+	-fx-border-color: #000000;
+	-fx-background-color: #583b69;
+}
+
+.label {
+	-fx-font-family: 'Open-sans';
+	-fx-text-fill: #FFFFFF;
+}
+
+.title_splash {
+	-fx-font-size: 24pt;
+}
+
+.subtitle_splash {
+	-fx-font-size: 18pt;
+}

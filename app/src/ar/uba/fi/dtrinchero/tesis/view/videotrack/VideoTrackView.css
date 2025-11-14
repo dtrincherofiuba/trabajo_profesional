@@ -1,0 +1,36 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+
+
+.BorderPane {
+	-fx-background-color: #F3F3F3;
+    -fx-border-color: #000000;
+    -fx-border-width: 1px;
+}
+
+.VideoImage {
+	-fx-background-color: #000000;
+}
+
+.ToolBar {
+    -fx-border-color: #000000;
+    -fx-border-width: 1px 0.0px 0.0px 0.0px ;
+}
+
+
+.menu-button > .arrow-button {
+    -fx-padding: 0;
+}
+
+.menu-button > .arrow-button > .arrow {
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+}
+
+.track-calibrated {
+    -fx-text-fill: #53e42e;
+}
+
+.track-notcalibrated {
+    -fx-text-fill: #e2512f;
+}
+

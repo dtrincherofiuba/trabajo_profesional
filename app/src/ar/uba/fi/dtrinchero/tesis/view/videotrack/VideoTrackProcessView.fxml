@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="contentBorderPane" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="400.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+   <center>
+      <TableView fx:id="markersTable" maxWidth="1.7976931348623157E308" BorderPane.alignment="CENTER">
+        <columns>
+          <TableColumn fx:id="markerIdColumn" minWidth="70.0" prefWidth="10.0" text="#ID" />
+          <TableColumn fx:id="markerNameColumn" maxWidth="-1.0" minWidth="400.0" prefWidth="-1.0" resizable="false" text="Nombre del marcador" />
+          <TableColumn fx:id="markerEmulatedColumn" maxWidth="-1.0" minWidth="400.0" prefWidth="-1.0" resizable="false" text="Emulado" />
+          <TableColumn fx:id="markerPositionColumn" maxWidth="-1.0" minWidth="400.0" prefWidth="-1.0" resizable="false" text="Position" />
+        </columns>
+         <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+         </columnResizePolicy>
+      </TableView>
+   </center>
+   <bottom>
+      <VBox prefHeight="50.0" prefWidth="672.0" spacing="5.0" BorderPane.alignment="CENTER">
+         <children>
+            <HBox alignment="CENTER_LEFT" maxWidth="1.7976931348623157E308" prefHeight="100.0" VBox.vgrow="ALWAYS">
+               <children>
+                  <Button fx:id="processButton" mnemonicParsing="false" text="Comenzar procesamiento">
+                     <HBox.margin>
+                        <Insets right="10.0" />
+                     </HBox.margin></Button>
+                  <Button fx:id="nextButton" disable="true" mnemonicParsing="false" text="Continuar">
+                     <HBox.margin>
+                        <Insets right="10.0" />
+                     </HBox.margin></Button>
+                  <Region maxWidth="1.7976931348623157E308" HBox.hgrow="ALWAYS" />
+                  <Button fx:id="cancelButton" alignment="CENTER_RIGHT" cancelButton="true" mnemonicParsing="false" text="Cancelar" />
+               </children>
+            </HBox>
+         </children>
+         <padding>
+            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+         </padding>
+      </VBox>
+   </bottom>
+   <top>
+      <StackPane BorderPane.alignment="CENTER_LEFT" fx:id="imageContainerPane">
+         <ImageView fx:id="imagePreview" pickOnBounds="true" preserveRatio="true" smooth="false" styleClass="VideoImage" fitHeight="480"/>
+         <Label fx:id="mousePositionLabel" text="" textFill="black" StackPane.alignment="TOP_RIGHT">
+            <StackPane.margin>
+               <Insets right="5.0" top="5.0" />
+            </StackPane.margin></Label>
+      </StackPane>
+   </top>
+</BorderPane>

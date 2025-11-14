@@ -1,0 +1,52 @@
+.chart {
+    -fx-padding: 10px;
+    -fx-background-color: #3C3D3D;
+}
+
+.chart-plot-background {
+    -fx-background-color: transparent;
+}
+
+.axis {
+    -fx-tick-label-fill: #cac9c8;
+}
+ 
+
+.axis:top {
+    -fx-border-color: transparent;
+}
+
+.axis:right {
+    -fx-border-color: transparent;
+}
+
+.axis:bottom {
+    -fx-border-color: transparent;
+}
+
+.axis:left {
+    -fx-border-color: transparent;
+}
+
+.chart-horizontal-grid-lines {
+    -fx-stroke: transparent;
+}
+
+.chart-vertical-grid-lines {
+    -fx-stroke: #343534;
+    -fx-stroke-dash-array: none;
+}
+
+.chart-series-line {    
+    -fx-stroke-width: 1px;
+    -fx-effect: null;
+}
+
+.chart-view-title {
+    -fx-padding-left: 10px;
+    -fx-text-fill: #cac9c8;
+}
+
+.chart-view-value {
+    -fx-text-fill: #cac9c8;
+}

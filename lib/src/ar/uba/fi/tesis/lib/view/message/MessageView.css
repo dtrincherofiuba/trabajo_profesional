@@ -1,0 +1,46 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+
+.message {
+	-fx-padding: 15px;
+    -fx-border-width:  1px;
+    -fx-border-style: solid;
+    -fx-border-radius: 4px;
+}
+
+.message-success {
+	-fx-text-fill: #3c763d;
+    -fx-background-color: #dff0d8;
+    -fx-border-color: #d6e9c6;
+}
+
+.message-success .label {
+	-fx-text-fill: #3c763d;
+}
+
+.message-info {
+    -fx-background-color: #d9edf7;
+    -fx-border-color: #bce8f1;
+}
+
+.message-info .label {
+	-fx-text-fill: #31708f;
+}
+
+.message-warning {
+    -fx-background-color: #fcf8e3;
+    -fx-border-color: #faebcc;
+}
+
+.message-warning .label {
+	-fx-text-fill: #8a6d3b;
+}
+
+.message-danger {
+	-fx-text-fill: #a94442;
+    -fx-background-color: #f2dede;
+    -fx-border-color: #ebccd1;
+}
+
+.message-danger .label {
+	-fx-text-fill: #a94442;
+}
